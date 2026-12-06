@@ -5,8 +5,8 @@
   const CLE = 'renard-v1';
   // Évolution des jauges, en points par heure
   const TAUX = {
-    eveille: { ventre: -3, bonheur: -2, pelage: -1.5, energie: -3 },
-    dort: { ventre: -1.5, bonheur: -0.5, pelage: -0.5, energie: 20 },
+    eveille: { ventre: -6, bonheur: -4, pelage: -3, energie: -6 },
+    dort: { ventre: -3, bonheur: -1, pelage: -1, energie: 20 },
   };
   const PLANCHER = 10; // avec le temps, une jauge ne descend jamais plus bas
   const NOURRITURES = [
